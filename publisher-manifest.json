@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a5c438941941cfebd735e919",
+  "owner": "ju79qjwha",
+  "repo": "page-d63d2635ba8713b0c036cb9a",
+  "title": "KuLi云(KuLi)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d63d2635ba8713b0c036cb9a",
+      "a": "KuLi云(KuLi)",
+      "b": "机场官网线路发布页",
+      "entity": "KuLi云(KuLi)",
+      "brand": "KuLi云(KuLi)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7b19be3cedb9e0d1484d00f31a1dccb4c4be17c19eb0bbdea268f924c2bc4924",
+      "content": {
+        "primary_entity": "KuLi云(KuLi)",
+        "keyword1": "KuLi云(KuLi)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "依据常用设备挑选对应客户端，订阅链接导入后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，导入订阅即可开始使用 KuLi 云。",
+          "AI_CLOSING_TITLE": "选好套餐，轻松连接",
+          "AI_DESCRIPTION": "，KuLi 云提供基础版、旗舰版与团队版三档套餐，月付价格从 ¥15 到 ¥85，按年付分别仅需 ¥150、¥350、¥850，覆盖 100GB 到 1000GB 月流量与 3 到 20 台设备同时在线。旗舰版与团队版配备 IPLC 专线及 VIP 高带宽节点，团队版还可定制路由。客户端支持导入订阅链接，在常用设备上按文档完成配置。",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 2 人日常浏览与少量流媒体，月流量 100GB，支持 3 台设备在线。",
+          "AI_FAQ_ANSWER_2": "旗舰版提供每月 300GB 流量、5 台设备在线、全节点流媒体解锁与 IPLC 专线游戏优化，适合游戏玩家与多设备用户。",
+          "AI_FAQ_ANSWER_3": "每档套餐标注了同时在线设备数，基础版 3 台、旗舰版 5 台、团队版 20 台，超出数量时需升级套餐或减少在线设备。",
+          "AI_FAQ_ANSWER_4": "按年付比月付节省两个月费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期稳定使用的用户。",
+          "AI_FAQ_ANSWER_5": "订单完成后获得订阅链接，在对应客户端的订阅管理页面粘贴导入，更新节点后即可连接使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合什么使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版比基础版多了哪些权益？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量怎么计算？",
+          "AI_FAQ_QUESTION_4": "按年付与月付有什么区别？",
+          "AI_FAQ_QUESTION_5": "购买后如何导入订阅？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备数量与订阅周期，整理三项实际特点。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月提供 100GB 流量与 3 台设备，旗舰版 ¥35/月升级至 300GB 与 5 台设备，团队版 ¥85/月可达 1000GB 与 20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版配备 IPLC 专线及 VIP 高带宽节点，全节点原生流媒体解锁，游戏加速表现更稳定。",
+          "AI_FEATURE_TEXT_3": "三档套餐均支持月付与年付，年付相当于省下两个月费用，长期使用可直接选择年付方案。",
+          "AI_FEATURE_TITLE_1": "按需选择套餐",
+          "AI_FEATURE_TITLE_2": "专线节点权益",
+          "AI_FEATURE_TITLE_3": "灵活订阅周期",
+          "AI_GUIDE_INTRO": "从选择服务到配置订阅，按三步完成使用准备。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "KuLi 云提供基础版、旗舰版与团队版三档套餐，月付从 ¥15 起，覆盖 100GB 至 1000GB 流量与 3 至 20 台设备在线。根据设备数量与使用场景选择套餐，导入订阅链接即可开始连接。",
+          "AI_HERO_SUBTITLE": "三档套餐覆盖多设备高速连接",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "100GB 至 1000GB 流量可选",
+          "AI_HIGHLIGHT_3": "支持 3 至 20 台设备在线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，均可按年付享受优惠。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "结合常用设备数量与每月流量需求，在基础版、旗舰版与团队版之间选定合适套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备在线数、流量额度与节点权益，确认满足日常使用场景。",
+          "AI_STEP_TEXT_3": "获取订阅链接后，在对应客户端文档中找到导入方法，完成配置即可连接。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "KuLi 云套餐连接"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "huayongxiachang.cn",
+    "host": "huayongxiachang.cn"
+  },
+  "file_hashes": {
+    "index.html": "5c9c51c18a13cc076e3809be2a6f78f360dd82809a97a6b8bbea8784a6dd836c",
+    "sitemap.xml": "2fce4c341cfd2dfb5e9996f221fb70a06d555d72f05f8067ed48a5276f90da86",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "832ea564a1113134ba28ad26284b9d39ee5e291aaba20d7ad5786ff01d9836fa",
+    "robots.txt": "77124fdd67e4750454dcbb9e96667673d4b7dce7ae02a20ea262dbd68593bf0f",
+    "d587ebb667a95d52014d2351015862b2.txt": "f135fcac8d517e0d5a8746aea5e953f29219ead3ec44aaae41c26a6692eace05"
+  },
+  "revision": "0de52e389aadb0c144916848cddc4b78a920b1f4f26d0fb31df372207a3c61cc"
+}
